@@ -21,6 +21,11 @@ Ollama 之間傳送。
 
 模型權重不包含在這個 Git 倉庫中。
 
+## 完整部署指南
+
+請參閱 [`DEPLOYMENT.md`](./DEPLOYMENT.md)，其中包含硬體需求、GGUF 下載與
+校驗、Ollama 匯入、一鍵啟停、驗證及疑難排解。
+
 ## 安裝
 
 ```bash
